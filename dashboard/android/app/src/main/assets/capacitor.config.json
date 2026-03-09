@@ -1,0 +1,6 @@
+{
+	"appId": "com.gravity.smartirrigation",
+	"appName": "SmartIrrigation",
+	"webDir": "dist",
+	"bundledWebRuntime": false
+}
